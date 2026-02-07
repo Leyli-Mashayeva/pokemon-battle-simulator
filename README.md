@@ -31,19 +31,22 @@ An interactive turn-based Pokémon battle game with GUI, evolution mechanics, an
 6. Winner's Pokémon evolves to next level
 7. First to 3 wins becomes champion
 
-## Game Mechanics
+## 🔧 Game Mechanics
 
-### Elemental System
-* 🔥 Fire > 🌿 Grass
-* 🌿 Grass > 💧 Water
-* 💧 Water > 🔥 Fire
-* 🐛 Bug = ⚪ Normal (balanced)
+### Type Advantages
+* Water > Fire (80% chance for 2x damage)
+* Fire > Grass (80% chance for 2x damage)
+* Grass > Water (80% chance for 2x damage)
+* Bug > Normal (80% chance for 2x damage)
+* Normal > Bug (80% chance for 2x damage)
 
-### Evolution System
-Each Pokémon has 3 evolution levels:
-1. Level 1: Base form (e.g., Bulbasaur)
-2. Level 2: First evolution (e.g., Ivysaur)
-3. Level 3: Final form (e.g., Venusaur)
+### Evolution Path
+* Bulbasaur → Ivysaur → Venusaur
+* Charmander → Charmeleon → Charizard
+* Squirtle → Wartortle → Blastoise
+* Caterpie → Metapod → Butterfree
+* Weedle → Kakuna → Beedrill
+* Pidgey → Pidgeotto → Pidgeot
 
 ### Damage Calculation
 * Physical Attack: 75-100% of base attack
@@ -56,8 +59,19 @@ Each Pokémon has 3 evolution levels:
 * Evolution progression system
 * Real-time data tracking
 
-# ⚠️ Important Notes
+## 🛠️ Technologies Used
+* Python 3.x – Core programming
+* Tkinter – GUI development
+* Matplotlib – Data visualization
+* Pandas – Data handling and Excel export
+* PIL (Pillow) – Image processing
+* CSV Module – Pokémon data management
+
+## ⚠️ Important Notes
 * Pokémon names and concepts are trademarks of Nintendo
-* This is an educational project, not for commercial use
+* This project is for educational purposes only
 * Images are not included due to copyright restrictions
 * Use free alternative images or create your own
+
+## 👨‍🎓 About
+Developed as a university project to demonstrate OOP principles, GUI development, and data visualization in Python.
